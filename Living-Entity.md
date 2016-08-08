@@ -24,24 +24,36 @@ The Living Entity object represents any living entity including players.
 
 #### currentHealth ####
 
+__Required__ | Type: `string` 
+
 ===
 
 #### location ####
+
+__Required__ | Type: `string` 
 
 ===
 
 #### maxHealth ####
 
+__Required__ | Type: `string` 
+
 ===
 
 #### name ####
+
+__Required__ | Type: `string` 
 
 ===
 
 #### potions ####
 
+__Required__ | Type: `string` 
+
 ====
 
 #### type ####
+
+__Required__ | Type: `string` 
 
 ====

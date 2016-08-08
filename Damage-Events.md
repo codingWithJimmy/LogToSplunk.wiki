@@ -7,8 +7,8 @@ This event represents any event that results in the health of a player or creatu
 
 ```JSON
 {
-  "action": "creature_death",
-  "category": "death",
+  "action": "death",
+  "category": "damage",
   "gameTime": 52873911,
   "attacker": {
     "currentHealth": 20.0,
@@ -18,7 +18,7 @@ This event represents any event that results in the health of a player or creatu
       "z": 517.23
     },
     "maxHealth": 20.0,
-    "name": "LordProducer008",
+    "name": "Player",
     "potions": [],
     "type": "player"
   },
@@ -43,7 +43,7 @@ This event represents any event that results in the health of a player or creatu
 }
 ```
 
-# Damage Objects #
+# Properties #
 
 #### action ####
 
@@ -51,8 +51,16 @@ __Required__ | Type: `string`
 
 The action performed in the event. Must be one of the following:
 
-* player_death
-* creature_death
+* damage
+* death
+
+===
+
+#### attacker ####
+
+__Optional__ | Type: [`LivingEntity`](Living-Entity)
+
+The entity responsible for the source of the damage. 
 
 ===
 
@@ -72,8 +80,27 @@ The absolute in-game time of the event.
 
 ===
 
-#### attacker ####
+#### weapon ####
 
-__Optional__ | Type: [`LivingEntity`](Living-Entity)
+__Required__ | Type: `Instrument`
 
-The entity responsible for the source of the damage. 
+The instrument used to deal damage. 
+
+===
+
+#### victim ####
+
+__Required__ | Type: [`LivingEntity`](Living-Entity)
+
+The entity receiving the damage.
+
+===
+
+#### world ####
+
+__Required__ | Type: `string`
+
+The Minecraft world in which the damage took place. 
+
+===
+
