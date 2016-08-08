@@ -14,7 +14,7 @@ The Living Entity object represents any living entity including players.
       "z": 517.23
     },
     "maxHealth": 20.0,
-    "name": "LordProducer008",
+    "name": "User",
     "potions": [],
     "type": "player"
   }
