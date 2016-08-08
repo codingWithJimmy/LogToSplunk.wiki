@@ -74,6 +74,6 @@ The absolute in-game time of the event.
 
 #### attacker ####
 
-__Optional__ | Type: [`LivingEntity`](Living Entity.md)
+__Optional__ | Type: [`LivingEntity`](Living-Entity)
 
 The entity responsible for the source of the damage. 
