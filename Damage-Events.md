@@ -98,7 +98,7 @@ The entity receiving the damage.
 
 #### weapon ####
 
-__Required__ | Type: `Instrument`
+__Required__ | Type: [`Instrument`](Instrument)
 
 The instrument used to deal damage.
 

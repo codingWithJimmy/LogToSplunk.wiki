@@ -35,7 +35,7 @@ The current health value of the entity at the time of the event.
 
 #### location ####
 
-__Required__ | Type: [`location`](location.md)
+__Required__ | Type: [`location`](Location)
 
 The location of the event.
 
