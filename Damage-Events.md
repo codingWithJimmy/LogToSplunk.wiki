@@ -8,8 +8,6 @@ This event represents any event that results in the health of a player or creatu
 ```JSON
 {
   "action": "death",
-  "category": "damage",
-  "gameTime": 52873911,
   "attacker": {
     "currentHealth": 20.0,
     "location": {
@@ -22,6 +20,8 @@ This event represents any event that results in the health of a player or creatu
     "potions": [],
     "type": "player"
   },
+  "category": "damage",
+  "gameTime": 52873911,
   "minecraft_server": "SplunkCraft2016",
   "victim": {
     "currentHealth": 0.0,
@@ -47,7 +47,7 @@ This event represents any event that results in the health of a player or creatu
 
 #### action ####
 
-__Required__ | Type: `string` 
+__Required__ | Type: `string`
 
 The action performed in the event. Must be one of the following:
 
@@ -60,13 +60,13 @@ The action performed in the event. Must be one of the following:
 
 __Optional__ | Type: [`LivingEntity`](Living-Entity)
 
-The entity responsible for the source of the damage. 
+The entity responsible for the source of the damage.
 
 ===
 
 #### category ####
 
-__Required__ | Type: `string` 
+__Required__ | Type: `string`
 
 The category of the event. Always "damage"
 
@@ -76,15 +76,15 @@ The category of the event. Always "damage"
 
 __Required__ | Type: `integer`
 
-The absolute in-game time of the event. 
+The absolute in-game time of the event.
 
 ===
 
-#### weapon ####
+#### minecraft_server ####
 
-__Required__ | Type: `Instrument`
+__Required__ | Type: `string`
 
-The instrument used to deal damage. 
+The name of the Minecraft server as defined in the _LogToSplunk.properties_ file.
 
 ===
 
@@ -96,11 +96,19 @@ The entity receiving the damage.
 
 ===
 
+#### weapon ####
+
+__Required__ | Type: `Instrument`
+
+The instrument used to deal damage.
+
+===
+
 #### world ####
 
 __Required__ | Type: `string`
 
-The Minecraft world in which the damage took place. 
+The Minecraft world in which the damage took place.
 
 ===
 
