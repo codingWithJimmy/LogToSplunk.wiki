@@ -1,6 +1,6 @@
 # LogToSplunk Wiki #
 * [[Home]]
-* Events
+* [[Events]]
     - [Damage Events](Damage-Events)
 * Objects
     - [Instruments](Instrument)
